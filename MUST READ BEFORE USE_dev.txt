@@ -17,7 +17,7 @@ Do not use these words when using the software as they can damage You're system:
 
 These words match core Windows components. They can leave Windows unable to boot, even though your backup exists. You would need a restore point or Safe Mode to recover.
 
-windows, microsoft, system, software, services
+Opera, windows, microsoft, system, software, services
 control, current, version, policies, security
 explorer, shell, classes, drivers, kernel, hardware
 exe, dll, sys, com, win, ole,: 
