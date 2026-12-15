@@ -4,7 +4,7 @@ Simple Windows Registry Cleaner (SWRC) Made by Stjepan.
 Simple guidelines on how not to destroy You're system.
 
 
-DO NOT USE THE SOFTWARE FOR CLEANUP IF YOU DIDN'T FIRSTLY UNINSTALLED THE APPLICATION THAT YOU WHISH TO CLEANUP.
+DO NOT USE THE SOFTWARE FOR CLEANUP IF YOU DIDN'T FIRSTLY UNINSTALLE THE APPLICATION THAT YOU WHISH TO CLEANUP.
 
 DO NOT USE THE SOFTWARE FOR CLEANUP IF THE APPLICATION REQUESTED A SYSTEM RESTART OR SIMILAR BEFORE IT WAS FULLY DELETED.
 
@@ -55,12 +55,15 @@ THE "!AUTOMATIC UPDATE!" MUST BE OFF and no "restart" or "installation-pending u
 
 Open Settings > System > About > Advanced system settings > Hardware tab > Device Installation Settings, and choose "No".
 
-(OPTIONAL) Windows 11 Pro: open gpedit.msc and go to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage updates offered from Windows
-			   Update. Then set "Do not include drivers with Windows Updates" to Enabled.
+(OPTIONAL) Windows 11 Pro: open gpedit.msc and go to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage updates
+						   offered from Windows Update. Then set "Do not include drivers with Windows Updates" to Enabled.
 
 	   Windows 11 Home (no gpedit): run this in an administrator Command Prompt, which sets the same switch in the registry:
 
+
 					reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /v ExcludeWUDriversInQualityUpdate /t REG_DWORD /d 1 /f
+
+
 
 
 Do not use the engine if you have a driver installation pending for example: nvidia in the device manager: 
@@ -70,7 +73,9 @@ Open Device Manager and look under "Display adapters"(in this example its nvidia
 It must show Microsoft Basic Display Adapter.
 If it shows NVIDIA with yellow triangle, or if Windows Update has reinstalled an NVIDIA driver after DDU, do not run the engine!
 
-I would usually take a extra care and restart windows after disabling these 3 to make sure nothing was done in between.
+I would usually take a extra care and restart windows after disabling these 3 to make sure nothing was done in between. (Check one more time).
+
+
 
 After it has been done. Reverse these three step by step, the script for the windows home edition reversal of modification is:
 
@@ -78,7 +83,8 @@ reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /v ExcludeWUDri
 
 
 AMD is disabled due to security purposes. You can still look for amd.exe or similar.
-To uninstalled a amd driver, I would go myself to "regedit" and type amd to see what extensions are there.
+
+()To uninstall a amd driver, I would go myself to "regedit" and type amd to see what extensions are there.
 
 
 
