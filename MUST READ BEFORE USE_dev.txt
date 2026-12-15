@@ -1,0 +1,93 @@
+
+Simple Windows Registry Cleaner (SWRC) Made by Stjepan.
+
+Simple guidelines on how not to destroy You're system.
+
+
+DO NOT USE THE SOFTWARE FOR CLEANUP IF YOU DIDN'T FIRSTLY UNINSTALLED THE APPLICATION THAT YOU WHISH TO CLEANUP.
+
+DO NOT USE THE SOFTWARE FOR CLEANUP IF THE APPLICATION REQUESTED A SYSTEM RESTART OR SIMILAR BEFORE IT WAS FULLY DELETED.
+
+Do not use this app before its own cleanup/clean install software was run on you're device.
+
+Do not use these words when using the software as they can damage You're system:
+
+
+100% dangerous
+
+These words match core Windows components. They can leave Windows unable to boot, even though your backup exists. You would need a restore point or Safe Mode to recover.
+
+windows, microsoft, system, software, services
+control, current, version, policies, security
+explorer, shell, classes, drivers, kernel, hardware
+exe, dll, sys, com, win, ole,: 
+
+These appear in file paths stored in a huge number of values.
+Path pieces like c:\, users, program files: they sit inside thousands of values.
+Your Windows username or PC name, because they are inside every user profile path.
+Not great
+
+
+
+
+
+These probably won't stop Windows from booting, but they can break programs, drivers, devices, or settings you care about.
+
+update*, driver, device, network, audio, video
+intel, nvidia, amd, realtek, google, chrome, edge, office
+net: it matches .NET, Internet, Network, Netlogon, tor, and more.
+Common short words like app, data, file, user, setup, install, test, the...
+
+A long, unique name of a program you have already uninstalled works well, for example the full product name. The longer and more specific the word is, the safer it is.
+
+EXAMPLE:
+
+If you search for "update" this is very bad, but if you search for "librewolfupdater" than it is ok.
+
+While the best in this case would be to use: "librewolf" and the "librewolfupdater" will be gone aswell.
+
+
+
+Driver cleanup is possible, but !only! after you uninstall the driver and preform a "clean uninstall", using ddu etc..(optional).
+
+
+THE "!AUTOMATIC UPDATE!" MUST BE OFF and no "restart" or "installation-pending updates must be waiting for desired hardware or software.
+
+Open Settings > System > About > Advanced system settings > Hardware tab > Device Installation Settings, and choose "No".
+
+(OPTIONAL) Windows 11 Pro: open gpedit.msc and go to Computer Configuration > Administrative Templates > Windows Components > Windows Update > Manage updates offered from Windows
+			   Update. Then set "Do not include drivers with Windows Updates" to Enabled.
+
+	   Windows 11 Home (no gpedit): run this in an administrator Command Prompt, which sets the same switch in the registry:
+
+					reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /v ExcludeWUDriversInQualityUpdate /t REG_DWORD /d 1 /f
+
+
+Do not use the engine if you have a driver installation pending for example: nvidia in the device manager: 
+
+
+Open Device Manager and look under "Display adapters"(in this example its nvidia so its display).
+It must show Microsoft Basic Display Adapter.
+If it shows NVIDIA with yellow triangle, or if Windows Update has reinstalled an NVIDIA driver after DDU, do not run the engine!
+
+I would usually take a extra care and restart windows after disabling these 3 to make sure nothing was done in between.
+
+After it has been done. Reverse these three step by step, the script for the windows home edition reversal of modification is:
+
+reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /v ExcludeWUDriversInQualityUpdate /t REG_DWORD /d 0 /f
+
+
+AMD is disabled due to security purposes. You can still look for amd.exe or similar.
+To uninstalled a amd driver, I would go myself to "regedit" and type amd to see what extensions are there.
+
+
+
+The best use for this software is to cleanup software traces that were not uninstalled by official uninstaller.
+
+You run this software on You're own consent. Me or the software is not responsible for You're loses (if they occur).
+
+
+
+SWRC
+
+Made by Stjepan.
