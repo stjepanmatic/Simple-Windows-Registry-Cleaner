@@ -41,16 +41,15 @@ Other applications seem malicious and modify unnecessary settings.
 You are just too bored of having to fix the registry by yourself.
 Then this program is perfect for you.
 
-I promise that it will save you time when reinstalling Windows and help with your psychological worries, like those that some technophobic people have—which is not bad—when believing that other applications are malicious and have saved some viruses in the registry or are tracking unnecessary things from there.
+I promise that it will save you time and keep you from reinstalling Windows.
+It will help with your psychological worries, like those that some technophobic people have—which may be (not bad) when believing that other applications are malicious and have saved some viruses in the registry or are tracking unnecessary things from there.
 
 Once you get used to this product, you may use it regularly after every uninstallation of software. This tool will be your best partner from now on.
 
-However, there can be some users facing problems or who were not reading the "MUST READ BEFORE USE" file so:
-
-as I stated: I can't provide any warranty or take responsibility for the use of the software.
+However, there can be some users facing problems or reckless users who were not reading the "MUST READ BEFORE USE" file.
 
 Criticism and problem reports are perfectly fine.
 
-I am avaible almost always at: stjepanmatic51@gmail.com for contact.
+I am avaible almost always at: stjepanmatic51@gmail.com for help with the software.
 
 This is aswell my paypal adress, so if you feel like you would help with a donation, you can donate to this e-mail.
