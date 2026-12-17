@@ -13,7 +13,7 @@ Do not use this app before its own cleanup/clean install software was run on you
 Do not use these words when using the software as they can damage You're system:
 
 
-100% dangerous
+100% dangerous:
 
 These words match core Windows components. They can leave Windows unable to boot, even though your backup exists. You would need a restore point or Safe Mode to recover.
 
@@ -29,7 +29,7 @@ Not great
 
 
 
-
+Semi-dangerous:
 
 These probably won't stop Windows from booting, but they can break programs, drivers, devices, or settings you care about.
 
@@ -47,6 +47,7 @@ If you search for "update" this is very bad, but if you search for "librewolfupd
 While the best in this case would be to use: "librewolf" and the "librewolfupdater" will be gone aswell.
 
 
+Special care for deleting the drivers leftovers:
 
 Driver cleanup is possible, but !only! after you uninstall the driver and preform a "clean uninstall", using ddu etc..(optional).
 
@@ -92,6 +93,16 @@ The best use for this software is to cleanup software traces that were not unins
 
 You run this software on You're own consent. Me or the software is not responsible for You're loses (if they occur).
 
+HOW TO USE?
+
+1. Open up the engine (SWRC) as administrator.
+2. Follow the on-screen guide and input yes where it is possible.
+3. When the engine promts you for you're keyworkd, just input it..
+4. You will need more confirmations especially in the SWRC.dev version.
+5. Text file will open and remove [DELETE] before anything that you wish to keep.
+6. Save the text file and exit the text file.
+7. Click enter in the engine windows.
+8. To restore anything you have changerd, there is a recovery file on the desktop. Just open up the .reg file.
 
 
 SWRC
