@@ -1,12 +1,17 @@
 This is free-to-use software for cleaning the Windows registry with the engine instead of doing it manually.
 
-There are 2 software programs:
+The easiest way of checking the software for malicious stuff is to copy its code and paste it in claude ai and ask him if this program is:
 
-SWRC.bat
+1. For deleting registry based on a specific key.
+2. Is there anything malicious inside the code?
 
-SWRC_dev.bat*
+If this code has anything malicious inside, than you have not downloaded the program from:
 
-*SWRC_dev has a feature to let the user decide which files they want to keep and which to delete.
+    https://github.com/stjepanmatic/Simple-Windows-Registry-Cleaner
+
+Claude gave it ranking: 6/10 for the SWRC and 9/10 for SWRC_dev.
+
+SWRC_dev has a feature to let the user decide which files they want to keep and which to delete.
 
 The SWRC software is an engine for Windows users that will basically search the registry for the keyword that you enter and create a backup of the same things it will delete from the registry. As simple as that.
 
