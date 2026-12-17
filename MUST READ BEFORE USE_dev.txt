@@ -8,6 +8,16 @@ DO NOT USE THE SOFTWARE FOR CLEANUP IF YOU DIDN'T FIRSTLY UNINSTALL THE APPLICAT
 
 DO NOT USE THE SOFTWARE FOR CLEANUP IF THE APPLICATION REQUESTED A SYSTEM RESTART OR SIMILAR BEFORE IT WAS FULLY DELETED.
 
+!*DO NOT DELETE ANYTHING*! IF THE VALUES, KEYS OR ANYTHING ELSE EXCEEDS 200 FOR A SINGLE UNIT.
+
+EXAMPLE: FOUND 250 KEYS, 0 VALUES
+
+or
+
+EXAMPLE: FOUND 250 KEYS, 1000 VALUES.
+
+This may be normal if you have never cleaned you're registry, but for the PC sake use try using a longer word or check it yourself in text file.
+
 Do not use this app before its own cleanup/clean install software was run on you're device.
 
 Do not use these words when using the software as they can damage You're system:
@@ -99,10 +109,7 @@ HOW TO USE?
 2. Follow the on-screen guide and input yes where it is possible.
 3. When the engine promts you for you're keyworkd, just input it..
 4. You will need more confirmations especially in the SWRC.dev version.
-5. Text file will open and remove [DELETE] before anything that you wish to keep.
-6. Save the text file and exit the text file.
-7. Click enter in the engine windows.
-8. To restore anything you have changerd, there is a recovery file on the desktop. Just open up the .reg file.
+5. To restore anything you have changerd, there is a recovery file on the desktop. Just open up the .reg file.
 
 
 SWRC
