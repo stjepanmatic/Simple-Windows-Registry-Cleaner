@@ -8,6 +8,16 @@ DO NOT USE THE SOFTWARE FOR CLEANUP IF YOU DIDN'T FIRSTLY UNINSTALL THE APPLICAT
 
 DO NOT USE THE SOFTWARE FOR CLEANUP IF THE APPLICATION REQUESTED A SYSTEM RESTART OR SIMILAR BEFORE IT WAS FULLY DELETED.
 
+!*DO NOT DELETE ANYTHING*! IF THE VALUES, KEYS OR ANYTHING ELSE EXCEEDS 200 FOR A SINGLE UNIT.
+
+EXAMPLE: FOUND 250 KEYS, 0 VALUES
+
+or
+
+EXAMPLE: FOUND 250 KEYS, 1000 VALUES.
+
+This may be normal if you have never cleaned you're registry, but for the PC sake use the: SWRC.dev instead.
+
 Do not use this app before its own cleanup/clean install software was run on you're device.
 
 Do not use these words when using the software as they can damage You're system:
