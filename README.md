@@ -25,6 +25,8 @@ However, if you are a nice guy and you use this software as a base or republish 
 You run this software at your own consent. Neither I nor the software is responsible for your losses (if they occur).
 
 Read this below if you wish to know more information.....
+-----------------------------------------------------------
+
 
 This software is perfectly capable of fixing some Windows errors, like uninstalled apps showing as an option for selecting default apps in Settings.
 
